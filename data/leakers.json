@@ -272,6 +272,29 @@
 			"references": [
 				{ "model": "S27", "title": "Privacy Display v2 claim", "url": "https://sammyguru.com/galaxy-s27-pro-ultra-display-upgrades-leak/" }
 			]
+		},
+		{
+			"name": "Vampire King",
+			"handle": "흡혈귀왕 on Meeco",
+			"signal": "low",
+			"focus": "Korean-market memory, storage and chipset planning",
+			"note": "A Meeco forum user posting as 흡혈귀왕 (Vampire King) who supplied two of the archive's late-November claims: a \"final\" RAM and storage plan on 23 November 2026 that gives LPDDR6 and UFS 5.0 to only three of ten configurations, and a 25 November account of why the Exynos 2700 stays out of the Galaxy S27 Ultra on cost and capacity grounds. Both were read only through Notebookcheck, Sammy Fans and Gadgets 360 relays that point at the same Meeco thread; no original post, document or procurement figure was opened. The memory plan's region is unstated and his earlier claim that South Korean S27, S27+ and S27 Pro models use Exynos conflicts with the European import records for the Pro. Listed at low for traceability: two posts read through relays are not a reliability record.",
+			"references": [
+				{ "model": "S27", "title": "Final RAM and storage plan, with LPDDR6 tied to higher storage tiers", "url": "https://www.notebookcheck.net/Galaxy-S27-Ultra-buyers-reportedly-need-the-512-GB-model-or-higher-for-faster-RAM-and-storage.1457240.0.html" },
+				{ "model": "S27", "title": "Cost and capacity explanation for the Ultra's Snapdragon-only status", "url": "https://www.notebookcheck.net/Money-not-quality-keeps-the-Exynos-2700-out-of-the-Galaxy-S27-Ultra-tipster-claims.1459150.0.html" },
+				{ "model": "S27", "title": "Second relay of the same Exynos account, naming Vampire King", "url": "https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-ultra-exynos-2700-chipset-option-dropped-reason-report-12378928" }
+			]
+		},
+		{
+			"name": "Jam Ancheta",
+			"handle": "YouTube channel",
+			"signal": "low",
+			"focus": "Dummy-unit hands-on videos",
+			"note": "A YouTube account that published a hands-on video of Galaxy S27 Pro and S27 Ultra dummy units on 26 November 2026, described by Android Authority, SammyGuru and Digital Trends. The video is the archive's second dummy artifact for the premium pair and repeats the four-opening camera ambiguity against Ice Universe's three-camera reading; it also compares the Ultra with an iPhone 18 Pro Max and the Pro with an iPhone 18 Pro. The video was not watched at source, the shells may follow an older design, and one appearance is not a reliability record. Listed for traceability only.",
+			"references": [
+				{ "model": "S27", "title": "Dummy-unit hands-on video for the Pro and Ultra", "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-ultra-dummy-units-hands-on-leak-3739584/" },
+				{ "model": "S27", "title": "Relay describing the same video", "url": "https://sammyguru.com/galaxy-s27-pro-ultra-dummy-units-hands-on-video/" }
+			]
 		}
 	]
 }

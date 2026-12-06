@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"model": "s27-ultra",
-	"latest": "2026-11-29",
+	"latest": "2026-12-06",
 	"timeline": "data/early-timeline.json",
 	"snapshots": [
 		{
@@ -81,6 +81,12 @@
 			"path": "data/snapshots/2026-11-29.json",
 			"title": "A CB certificate, a tiered memory plan and a price on the Exynos exit",
 			"sha256": "45df02ec3de64445019ff68585327ed6c758d91b188f531fbd0db0e42434d418"
+		},
+		{
+			"id": "2026-12-06",
+			"path": "data/snapshots/2026-12-06.json",
+			"title": "A split Privacy Display, a 3,000-nit panel and a 1,650-euro question",
+			"sha256": "dd8678ca1ad592c85c4afa8ba3400d3ad034428263e93592d556ecd808243908"
 		}
 	],
 	"checks": [
@@ -148,6 +154,11 @@
 			"date": "2026-11-29",
 			"outcome": "updated",
 			"notes": "Reviewed the whole S27 family rather than the Ultra alone, across GSMArena, Gadgets 360, Gizmochina, Notebookcheck, Sammy Fans, Geeky Gadgets, Android Authority, Digital Trends, SammyGuru and Samsung's Global Newsroom, covering reports dated 17 to 27 November 2026. Six new reports and fourteen sources: the UL Solutions CB certificate DK-188396-UL for the Ultra at 60 W, Vampire King's memory plan tying LPDDR6 and UFS 5.0 to higher storage tiers, the same account's cost-and-capacity explanation for the Snapdragon-only Ultra, Thinborne's four-model case video with an S Pen cutout reported on the Ultra, Jam Ancheta's dummy video for the Pro and Ultra, and Ice Universe's night-photography claim. No earlier claim was rewritten. Access limits: every named tipster post was read only through relays, the CB certificate and Meeco thread were not opened, Forbes returned an unsolvable captcha, and Samsung's Newsroom carried no S27 product statement through 26 November. No S27 specification is marked confirmed."
+		},
+		{
+			"date": "2026-12-06",
+			"outcome": "updated",
+			"notes": "Reviewed the whole S27 family across GSMArena, Android Authority, Sammy Fans, SamMobile, Gizmochina, Digital Trends and Smartprix, covering reports dated 24 November to 5 December 2026, and checked Samsung's newsroom and Unpacked reporting for any S27 statement. Eleven reports added, three earlier claims extended, three leaker entries updated. Every named tipster post was read only through relays; the One UI 9.5 APK, the Naver post and the Greek pricing report were not opened, and no S27 specification is confirmed."
 		}
 	]
 }

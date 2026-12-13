@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"model": "s27-ultra",
-	"latest": "2026-12-06",
+	"latest": "2026-12-13",
 	"timeline": "data/early-timeline.json",
 	"snapshots": [
 		{
@@ -87,6 +87,12 @@
 			"path": "data/snapshots/2026-12-06.json",
 			"title": "A split Privacy Display, a 3,000-nit panel and a 1,650-euro question",
 			"sha256": "dd8678ca1ad592c85c4afa8ba3400d3ad034428263e93592d556ecd808243908"
+		},
+		{
+			"id": "2026-12-13",
+			"path": "data/snapshots/2026-12-13.json",
+			"title": "Four FCC filings, a 40% privacy gain and a 128 GB argument",
+			"sha256": "1e4ec995285fe8b3255b1d8543281ecea98559ec6e6eb02187b60db29845b133"
 		}
 	],
 	"checks": [
@@ -159,6 +165,11 @@
 			"date": "2026-12-06",
 			"outcome": "updated",
 			"notes": "Reviewed the whole S27 family across GSMArena, Android Authority, Sammy Fans, SamMobile, Gizmochina, Digital Trends and Smartprix, covering reports dated 24 November to 5 December 2026, and checked Samsung's newsroom and Unpacked reporting for any S27 statement. Eleven reports added, three earlier claims extended, three leaker entries updated. Every named tipster post was read only through relays; the One UI 9.5 APK, the Naver post and the Greek pricing report were not opened, and no S27 specification is confirmed."
+		},
+		{
+			"date": "2026-12-13",
+			"outcome": "updated",
+			"notes": "Reviewed the whole S27 family rather than the Ultra alone, across GSMArena, Android Authority, Notebookcheck, SammyGuru, Gadgets 360, SamMobile, Sammy Fans and 9to5Google, covering reports dated 23 November to 12 December 2026, and checked Samsung's Global Newsroom for any S27 statement. Seven reports added, four earlier claims extended, three leaker entries updated. The FCC database and Samsung Argentina's support portal were read through outlets; every named tipster post was read only through relays; no S27 specification is confirmed."
 		}
 	]
 }

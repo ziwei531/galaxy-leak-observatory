@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"model": "s27-ultra",
-	"latest": "2026-12-13",
+	"latest": "2026-12-20",
 	"timeline": "data/early-timeline.json",
 	"snapshots": [
 		{
@@ -93,6 +93,12 @@
 			"path": "data/snapshots/2026-12-13.json",
 			"title": "Four FCC filings, a 40% privacy gain and a 128 GB argument",
 			"sha256": "1e4ec995285fe8b3255b1d8543281ecea98559ec6e6eb02187b60db29845b133"
+		},
+		{
+			"id": "2026-12-20",
+			"path": "data/snapshots/2026-12-20.json",
+			"title": "A 4.56 mm bump, a memory walk-back and a 6.48-inch Pro",
+			"sha256": "d22e0306335d1b33d0f5ccfc6e9ef1403c8a88c2e1412ebbfec243bee2f663d8"
 		}
 	],
 	"checks": [
@@ -170,6 +176,11 @@
 			"date": "2026-12-13",
 			"outcome": "updated",
 			"notes": "Reviewed the whole S27 family rather than the Ultra alone, across GSMArena, Android Authority, Notebookcheck, SammyGuru, Gadgets 360, SamMobile, Sammy Fans and 9to5Google, covering reports dated 23 November to 12 December 2026, and checked Samsung's Global Newsroom for any S27 statement. Seven reports added, four earlier claims extended, three leaker entries updated. The FCC database and Samsung Argentina's support portal were read through outlets; every named tipster post was read only through relays; no S27 specification is confirmed."
+		},
+		{
+			"date": "2026-12-20",
+			"outcome": "updated",
+			"notes": "Reviewed the whole S27 family rather than the Ultra alone, across GSMArena, Android Authority, Gadgets 360, SamMobile, Android Central, Notebookcheck, Digital Trends, Android Police and SammyGuru, covering reports dated 14-18 December 2026, and checked Samsung's newsroom for any S27 statement. Added ten reports and twenty-eight sources: the Ultra's 4.56 mm and Pro's 4.26 mm camera bump CAD breakdowns, the purported FCC simulation image of the Pro camera cluster, Diamond Glass production CAD screen sizes, a Lanzuk post on the Pro sharing the Ultra's M16 panel, Ice Universe's reversal on LPDDR6 and UFS 5.0, the 5.1 GHz Snapdragon for Galaxy clock, Indonesian TKDN and Singapore IMDA listings, the SM-S751U FE customs record and the One UI 9.5 cinematic Portrait Video filters; extended five earlier claims and updated two existing leaker entries plus two new low-signal accounts. Access limits: every named tipster post was read through relays, the FCC database and Diamond Glass's own page were not opened, PhoneArena returned a browser failure, and no S27 specification is confirmed."
 		}
 	]
 }

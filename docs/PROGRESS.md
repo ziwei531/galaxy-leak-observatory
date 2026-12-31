@@ -212,3 +212,8 @@
 - Recorded the access limits in the snapshot and research notes: every named tipster post was read through relays, the FCC database and Diamond Glass's own page were not opened, PhoneArena returned browser failures, and Samsung's Newsroom carried no S27 product statement in the window. No S27 specification is marked confirmed.
 - `npm run build`, `node scripts/check-history.js` and `git diff --check` pass, and a direct check confirmed every catalog model still loads its manifest and snapshot with manifest hashes matching, every claim's evidence and related identifiers resolving, and the snapshot carrying 115 claims and 251 sources.
 - Commit `ac98ecd7bf824b6b374c8698070bc99f798e5712` was pushed to `main`. Pages workflow [50569162696](https://github.com/ziwei531/galaxy-leak-observatory/actions/runs/50569162696) completed with build, deploy and verify-live all successful. Independently verified from Termux: `scripts/verify-live.js` passed against the pushed commit, and the live snapshot, S27 Family manifest and leaker index read back — the deployed `2026-12-20.json` hashes to `d22e0306335d1b33d0f5ccfc6e9ef1403c8a88c2e1412ebbfec243bee2f663d8`, the value recorded in the manifest, with 115 reports, 251 sources and 24 indexed people.
+
+## 2026-12-31 — S27 Family review
+
+- Reviewed family reporting, including the base, Plus, Pro, Ultra and FE. Added the Expert RAW Ocean Mode teardown and a separate base-model benchmark report; neither is proof of a shipping specification.
+- Added developer Eddie (@OneUIEddie) with a low archive signal for the reported unofficial workaround. The app, screenshot and benchmark database entry were not independently inspected; PhoneArena and the linked X post were inaccessible.

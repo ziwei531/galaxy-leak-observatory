@@ -4,6 +4,17 @@
 	"disclaimer": "Archive-based reliability signal, not a guarantee. A person can be accurate on one claim and wrong on another; repeated coverage of the same post is not independent confirmation.",
 	"leakers": [
 		{
+			"name": "Eddie",
+			"handle": "@OneUIEddie",
+			"handleUrl": "https://x.com/OneUIEddie",
+			"signal": "low",
+			"focus": "Samsung software development",
+			"note": "SammyGuru credits this developer with a screenshot of an unofficial Expert RAW workaround on an S26 Ultra. The screenshot was not inspected and this single reference does not establish a predictive track record.",
+			"references": [
+				{ "model": "S27", "title": "Expert RAW Ocean Mode teardown and workaround", "url": "https://sammyguru.com/samsung-expert-raw-galaxy-s27/" }
+			]
+		},
+		{
 			"name": "Steve Hemmerstoffer",
 			"handle": "@OnLeaks",
 			"handleUrl": "https://x.com/OnLeaks",
